@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Harish Thotli – AI & Digitalisation, PMP® | Open-source tools</title>
-<meta name="description" content="Harish Thotli – engineer and PMP®-certified project manager in medical technology. AI agents and automation, data-intelligence platforms, mobile and web apps, MDR projects. Free open-source tools: AI Use Case Canvas and PM Pocket Kit.">
+<meta name="description" content="Harish Thotli – engineer and PMP®-certified project manager in medical technology. AI agents and automation, data-intelligence platforms, mobile and web apps, MDR projects. Free open-source tools for the EU AI Act, MDR traceability, AI governance and project management.">
 <meta name="author" content="Harish Thotli">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://harishindl.github.io/">
@@ -27,13 +27,16 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
  {"@type":"Person","@id":"https://harishindl.github.io/#person","name":"Harish Thotli","url":"https://harishindl.github.io/",
-  "jobTitle":"Engineer and Project Manager (PMP®) – AI & Digitalisation","sameAs":["https://github.com/harishindl"],
+  "jobTitle":"Engineer and Project Manager (PMP®) – AI & Digitalisation","sameAs":["https://github.com/harishindl","https://www.linkedin.com/in/harishthotli"],
   "hasCredential":{"@type":"EducationalOccupationalCredential","name":"Project Management Professional (PMP®)"},
   "knowsAbout":["Artificial intelligence","AI agents","Process automation","EU AI Act","Application lifecycle management","Data platforms","Mobile app development","Web app development","Medical Device Regulation (MDR)","Project management","Earned value management","Data migration"],
   "knowsLanguage":["English","German"]},
  {"@type":"WebSite","@id":"https://harishindl.github.io/#site","url":"https://harishindl.github.io/","name":"Harish Thotli","author":{"@id":"https://harishindl.github.io/#person"}},
  {"@type":"SoftwareApplication","name":"AI Use Case Canvas","url":"https://harishindl.github.io/ai-use-case-canvas/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}},
- {"@type":"SoftwareApplication","name":"PM Pocket Kit","url":"https://harishindl.github.io/pm-pocket-kit/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}}
+ {"@type":"SoftwareApplication","name":"PM Pocket Kit","url":"https://harishindl.github.io/pm-pocket-kit/","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}},
+ {"@type":"SoftwareApplication","name":"MedTech AI Act Navigator","url":"https://harishindl.github.io/medtech-ai-act-navigator/","description":"Check whether AI in a medical device is high-risk under the EU AI Act and map obligations to MDR documentation.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}},
+ {"@type":"SoftwareApplication","name":"Trace","url":"https://harishindl.github.io/trace-matrix/","description":"Browser-based requirements traceability matrix linking user needs, requirements, risks and tests.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}},
+ {"@type":"SoftwareApplication","name":"AI Register","url":"https://harishindl.github.io/ai-register/","description":"AI inventory and Article 4 AI literacy record for the EU AI Act.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},"author":{"@id":"https://harishindl.github.io/#person"}}
 ]}
 </script>
 <style>
@@ -101,8 +104,35 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <section id="tools">
  <div class="wrap">
   <h2>Open-source tools</h2>
-  <p class="sub">Free, no sign-up, no tracking. Both run entirely in the browser, can be installed as an app and work offline.</p>
+  <p class="sub">Free, no sign-up, no tracking. Everything runs in your browser and your data stays on your device.</p>
   <div class="tools">
+   <article class="tool">
+    <img src="https://harishindl.github.io/medtech-ai-act-navigator/docs/screenshot.png" alt="MedTech AI Act Navigator – high-risk classification and MDR-mapped checklist" loading="lazy" width="960" height="608">
+    <div class="b">
+     <h3><img src="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2712%27%20fill=%27%230f766e%27/%3E%3Ctext%20x=%2732%27%20y=%2744%27%20font-family=%27Georgia,serif%27%20font-size=%2738%27%20font-weight=%27700%27%20fill=%27white%27%20text-anchor=%27middle%27%3EN%3C/text%3E%3C/svg%3E" alt="" width="32" height="32">MedTech AI Act Navigator</h3>
+     <p>Find out whether AI in a medical device is high-risk under the EU AI Act, which deadline applies, and where each obligation fits into your MDR file.</p>
+     <ul><li>Article 6 classification with MDR Rule 11 helper</li><li>Timeline incl. the 2 August 2028 date for devices</li><li>Checklist mapped to ISO 14971, IEC 62366 and PMS</li></ul>
+     <div class="links"><a class="go" href="https://harishindl.github.io/medtech-ai-act-navigator/">Open app</a><a class="src" href="https://github.com/harishindl/medtech-ai-act-navigator">Source code</a></div>
+    </div>
+   </article>
+   <article class="tool">
+    <img src="https://harishindl.github.io/ai-register/docs/screenshot.png" alt="AI Register – AI inventory with EU AI Act risk tiers and training status" loading="lazy" width="960" height="608">
+    <div class="b">
+     <h3><img src="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2712%27%20fill=%27%23c2410c%27/%3E%3Ctext%20x=%2732%27%20y=%2744%27%20font-family=%27Georgia,serif%27%20font-size=%2738%27%20font-weight=%27700%27%20fill=%27white%27%20text-anchor=%27middle%27%3ER%3C/text%3E%3C/svg%3E" alt="" width="32" height="32">AI Register</h3>
+     <p>Keep one list of every AI system in use, its EU AI Act risk tier and owner, and the AI literacy measures you have taken under Article 4.</p>
+     <ul><li>AI inventory with risk tiers and owners</li><li>Training status by group, flagged after 12 months</li><li>Printable audit report, CSV and JSON export</li></ul>
+     <div class="links"><a class="go" href="https://harishindl.github.io/ai-register/">Open app</a><a class="src" href="https://github.com/harishindl/ai-register">Source code</a></div>
+    </div>
+   </article>
+   <article class="tool">
+    <img src="https://harishindl.github.io/trace-matrix/docs/screenshot.png" alt="Trace – traceability matrix of requirements against tests" loading="lazy" width="960" height="608">
+    <div class="b">
+     <h3><img src="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2712%27%20fill=%27%231d4ed8%27/%3E%3Ctext%20x=%2732%27%20y=%2744%27%20font-family=%27Georgia,serif%27%20font-size=%2738%27%20font-weight=%27700%27%20fill=%27white%27%20text-anchor=%27middle%27%3ET%3C/text%3E%3C/svg%3E" alt="" width="32" height="32">Trace</h3>
+     <p>A traceability matrix for regulated engineering: link user needs, requirements, risks and tests and see every coverage gap at once.</p>
+     <ul><li>Matrix view with pass, fail and open results</li><li>Eight automatic gap checks</li><li>CSV export for Excel, JSON import and export</li></ul>
+     <div class="links"><a class="go" href="https://harishindl.github.io/trace-matrix/">Open app</a><a class="src" href="https://github.com/harishindl/trace-matrix">Source code</a></div>
+    </div>
+   </article>
    <article class="tool">
     <img src="https://harishindl.github.io/ai-use-case-canvas/docs/screenshot.png" alt="AI Use Case Canvas – priority matrix and scored use cases" loading="lazy" width="960" height="608">
     <div class="b">
